@@ -122,6 +122,8 @@ h2::after { content: ""; flex: 1; height: 1px; background: var(--border); margin
 
 /* project illustrations + small line icons */
 .card-art { width: 100%; height: auto; aspect-ratio: 16 / 9; display: block; margin-bottom: 18px; border-radius: 8px; border: 1px solid var(--border); background: var(--bg-2); }
+/* a lone card spans both columns, so keep its art at the same scale as the rest */
+.cards > .card:last-child:nth-child(odd) .card-art { max-width: 460px; margin-inline: auto; }
 .ico { width: 22px; height: 22px; flex-shrink: 0; fill: none; stroke: var(--accent); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 .entry-head h3, .card h3 { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; }
 .card p { flex: none; }

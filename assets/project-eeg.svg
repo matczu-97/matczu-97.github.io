@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0v32" fill="none" stroke="#18212e" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="halo" cx="50%" cy="48%" r="45%">
+      <stop offset="0%" stop-color="#4cc9f0" stop-opacity=".12"/>
+      <stop offset="100%" stop-color="#4cc9f0" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .wave { fill: none; stroke: #4cc9f0; stroke-width: 2.2; stroke-linecap: round; }
+      .edge { fill: none; stroke: #27374b; stroke-width: 1.4; }
+      .edge-hot { fill: none; stroke: #39ff9c; stroke-width: 1.8; opacity: .8; }
+      .node { fill: #0f141c; stroke: #4cc9f0; stroke-width: 2.2; }
+      .node-out { fill: #0f141c; stroke: #39ff9c; stroke-width: 2.4; }
+      .t { font-family: "JetBrains Mono", ui-monospace, Consolas, monospace; font-size: 15px; fill: #7a8aa3; }
+      .ta { font-family: "JetBrains Mono", ui-monospace, Consolas, monospace; font-size: 15px; fill: #39ff9c; }
+    </style>
+  </defs>
+
+  <rect width="640" height="360" fill="#0f141c"/>
+  <rect width="640" height="360" fill="url(#grid)" opacity=".7"/>
+  <rect width="640" height="360" fill="url(#halo)"/>
+
+  <!-- eeg channels -->
+  <g>
+    <path class="wave" d="M40 90q9-18 18 0t18 0t18 0t18 0t18 0t18 0t18 0t18 0t18 0t18 0"/>
+    <path class="wave" d="M40 150q9 22 18 0t18 0t18 0t18 0t18 0t18 0t18 0t18 0t18 0t18 0" opacity=".85"/>
+    <path class="wave" d="M40 210q9-12 18 0t18 0t18 0t18 0t18 0t18 0t18 0t18 0t18 0t18 0" opacity=".7"/>
+    <path class="wave" d="M40 270q9 16 18 0t18 0t18 0t18 0t18 0t18 0t18 0t18 0t18 0t18 0" opacity=".55"/>
+  </g>
+  <text class="t" x="130" y="330" text-anchor="middle">19 ch &#183; 128 Hz</text>
+
+  <!-- network edges -->
+  <g class="edge">
+    <path d="M300 90 390 120M300 90 390 180M300 90 390 240"/>
+    <path d="M300 150 390 120M300 150 390 180M300 150 390 240"/>
+    <path d="M300 210 390 120M300 210 390 180M300 210 390 240"/>
+    <path d="M300 270 390 120M300 270 390 180M300 270 390 240"/>
+    <path d="M390 120 468 152M390 120 468 216M390 180 468 152M390 180 468 216M390 240 468 152M390 240 468 216"/>
+  </g>
+  <g class="edge-hot">
+    <path d="M300 150 390 180M390 180 468 152"/>
+  </g>
+
+  <!-- network nodes -->
+  <g class="node">
+    <circle cx="300" cy="90" r="11"/><circle cx="300" cy="150" r="11"/>
+    <circle cx="300" cy="210" r="11"/><circle cx="300" cy="270" r="11"/>
+    <circle cx="390" cy="120" r="11"/><circle cx="390" cy="180" r="11"/><circle cx="390" cy="240" r="11"/>
+  </g>
+  <g class="node-out" filter="url(#glow)">
+    <circle cx="468" cy="152" r="13"/>
+  </g>
+  <circle class="node-out" cx="468" cy="216" r="13" opacity=".5"/>
+
+  <text class="ta" x="494" y="158">ADHD</text>
+  <text class="t" x="494" y="222">control</text>
+</svg>

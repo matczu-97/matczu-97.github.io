@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0v32" fill="none" stroke="#18212e" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="halo" cx="50%" cy="48%" r="45%">
+      <stop offset="0%" stop-color="#39ff9c" stop-opacity=".12"/>
+      <stop offset="100%" stop-color="#39ff9c" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .win { fill: #0b1119; stroke: #4cc9f0; stroke-width: 2.2; }
+      .bar { fill: none; stroke: #27374b; stroke-width: 2; }
+      .code { font-family: "JetBrains Mono", ui-monospace, Consolas, monospace; font-size: 17px; fill: #aebbd0; }
+      .p { fill: #39ff9c; }
+      .pipe { fill: #39ff9c; font-weight: 700; }
+      .c { fill: #55657e; }
+      .sig { fill: #4cc9f0; }
+      .t { font-family: "JetBrains Mono", ui-monospace, Consolas, monospace; font-size: 14px; fill: #55657e; }
+    </style>
+  </defs>
+
+  <rect width="640" height="360" fill="#0f141c"/>
+  <rect width="640" height="360" fill="url(#grid)" opacity=".7"/>
+  <rect width="640" height="360" fill="url(#halo)"/>
+
+  <rect class="win" x="54" y="46" width="532" height="268" rx="12"/>
+  <path class="bar" d="M54 86h532"/>
+  <circle cx="80" cy="66" r="5" fill="#39ff9c"/>
+  <circle cx="100" cy="66" r="5" fill="#4cc9f0"/>
+  <circle cx="120" cy="66" r="5" fill="#3b4a60"/>
+  <text class="t" x="320" y="71" text-anchor="middle">smash &#8212; advanced.sh</text>
+
+  <text class="code" x="80" y="126"><tspan class="p">$</tspan> ./advanced.sh</text>
+  <text class="code" x="80" y="164"><tspan class="p">$</tspan> cat jobs.txt <tspan class="pipe">|</tspan> grep run <tspan class="pipe">|</tspan> wc -l</text>
+  <text class="code" x="80" y="202"><tspan class="p">$</tspan> ./worker &amp; <tspan class="c">[1] 2471</tspan></text>
+  <text class="code" x="80" y="240"><tspan class="p">$</tspan> fg %1 <tspan class="sig">^C</tspan> <tspan class="c">SIGINT -&gt; reaped</tspan></text>
+  <text class="code" x="80" y="278"><tspan class="p">$</tspan></text>
+  <g filter="url(#glow)">
+    <rect x="98" y="263" width="11" height="20" fill="#39ff9c"/>
+  </g>
+</svg>

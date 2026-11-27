@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0v32" fill="none" stroke="#18212e" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="halo" cx="50%" cy="48%" r="45%">
+      <stop offset="0%" stop-color="#39ff9c" stop-opacity=".14"/>
+      <stop offset="100%" stop-color="#39ff9c" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M0 0 10 5 0 10z" fill="#4cc9f0"/>
+    </marker>
+    <style>
+      .cy { fill: none; stroke: #4cc9f0; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+      .gr { fill: none; stroke: #39ff9c; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+      .dim { fill: none; stroke: #3b4a60; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+      .flow { fill: none; stroke: #4cc9f0; stroke-width: 2; stroke-linecap: round; opacity: .75; marker-end: url(#arrow); }
+      .t { font-family: "JetBrains Mono", ui-monospace, Consolas, monospace; font-size: 15px; fill: #7a8aa3; }
+      .ta { font-family: "JetBrains Mono", ui-monospace, Consolas, monospace; font-size: 15px; fill: #39ff9c; }
+      .big { font-family: "JetBrains Mono", ui-monospace, Consolas, monospace; font-size: 22px; font-weight: 700; fill: #39ff9c; }
+    </style>
+  </defs>
+
+  <rect width="640" height="360" fill="#0f141c"/>
+  <rect width="640" height="360" fill="url(#grid)" opacity=".7"/>
+  <rect width="640" height="360" fill="url(#halo)"/>
+
+  <!-- job listings -->
+  <g>
+    <rect class="dim" x="44" y="72" width="130" height="58" rx="7"/>
+    <path class="cy" d="M62 94h48"/><path class="dim" d="M62 112h74"/>
+    <rect class="dim" x="44" y="151" width="130" height="58" rx="7"/>
+    <path class="cy" d="M62 173h62"/><path class="dim" d="M62 191h56"/>
+    <rect class="dim" x="44" y="230" width="130" height="58" rx="7"/>
+    <path class="cy" d="M62 252h40"/><path class="dim" d="M62 270h70"/>
+  </g>
+  <text class="t" x="109" y="320" text-anchor="middle">listings</text>
+
+  <path class="flow" d="M182 101h44l18 54"/>
+  <path class="flow" d="M182 180h66"/>
+  <path class="flow" d="M182 259h44l18-54"/>
+
+  <!-- agent core -->
+  <g filter="url(#glow)">
+    <path class="gr" d="M320 122l49 29v58l-49 29-49-29v-58z"/>
+  </g>
+  <circle cx="320" cy="180" r="4" fill="#4cc9f0"/>
+  <text class="big" x="320" y="174" text-anchor="middle">AI</text>
+  <text class="t" x="320" y="320" text-anchor="middle">claude scoring</text>
+
+  <path class="flow" d="M376 180h52"/>
+
+  <!-- tailored resume -->
+  <path class="cy" d="M444 88h100l24 24v160a6 6 0 0 1-6 6H450a6 6 0 0 1-6-6V94a6 6 0 0 1 6-6z"/>
+  <path class="cy" d="M544 88v24h24"/>
+  <path class="gr" d="M468 146h58"/>
+  <path class="dim" d="M468 170h76M468 192h76M468 214h50"/>
+  <g filter="url(#glow)">
+    <rect class="gr" x="498" y="238" width="56" height="26" rx="13"/>
+  </g>
+  <text class="ta" x="526" y="257" text-anchor="middle">92</text>
+  <text class="t" x="506" y="320" text-anchor="middle">resume.docx</text>
+</svg>
