@@ -11,8 +11,8 @@
   var typed = document.getElementById("typed");
   var roles = [
     "Real-Time Software Engineer",
-    "C++ Developer",
-    "React & React Native Developer"
+    "C++ & Python Developer",
+    "Linux Systems Engineer"
   ];
 
   if (typed && !reduceMotion) {

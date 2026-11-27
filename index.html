@@ -11,12 +11,11 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
-<!-- Tip: to hide every image slot that has no picture yet, change <body> to <body class="hide-empty"> -->
 <body>
   <div class="bg-grid" aria-hidden="true"></div>
 
   <header class="nav">
-    <a class="logo" href="#top" aria-label="Home"><span class="prompt">&gt;</span> mc<span class="cursor">_</span></a>
+    <a class="logo" href="#top" aria-label="Matan Czuckermann, home"><span class="prompt">&gt;</span> matan czuckermann<span class="cursor">_</span></a>
     <nav aria-label="Primary">
       <a href="#about">about</a>
       <a href="#experience">experience</a>
@@ -33,16 +32,16 @@
         <p class="mono muted"><span class="prompt">~/matan $</span> whoami</p>
         <h1>Matan Czuckermann</h1>
         <p class="role mono"><span id="typed">Real-Time Software Engineer</span><span class="cursor">|</span></p>
-        <p class="lead">I write real-time C++ by day and build web and mobile apps with React and React Native by night.</p>
+        <p class="lead">Software Engineer (Cum Laude, GPA 91) with 4 years of professional experience in production C++ and Python, specializing in high-performance real-time systems on Linux with deep knowledge of the TCP/IP network stack.</p>
         <div class="cta">
           <a class="btn primary" href="#projects">View projects</a>
           <a class="btn" href="#contact">Get in touch</a>
         </div>
       </div>
-      <div class="avatar" aria-hidden="false">
+      <div class="avatar">
         <img src="assets/photo.jpg" alt="Portrait of Matan Czuckermann"
              onerror="this.parentElement.classList.add('no-photo'); this.remove();">
-        <span class="initials" aria-hidden="true">MC</span>
+        <svg class="fallback-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></svg>
       </div>
     </section>
 
@@ -52,37 +51,25 @@
       <div class="about-grid">
         <div class="about-text">
           <p>
-            I'm a software engineer (B.Sc., cum laude) with 4 years of professional experience in production C++
-            and Python, specializing in high-performance, real-time systems on Linux with deep knowledge of the
-            TCP/IP network stack. I'm experienced in low-level networking, performance optimization and
-            hardware-software co-development, and familiar with ML frameworks, LLM tooling and parallel
-            programming.
-          </p>
-          <p>
-            Outside of work I build web and mobile products with React and React Native, and I enjoy projects
-            that sit at the edge of what I already know, from post-quantum cryptography to machine learning on
-            EEG data and AI-driven automation.
+            Software Engineer (Cum Laude, GPA 91) with 4 years of professional experience in production C++ and
+            Python, specializing in high-performance real-time systems on Linux with deep knowledge of the TCP/IP
+            network stack. Experienced in low-level networking, performance optimization, and hardware-software
+            co-development. Familiar with ML frameworks, LLM tooling, and parallel programming concepts.
           </p>
         </div>
-        <div class="about-side">
-          <figure class="slot">
-            <img src="assets/about.jpg" alt="Matan at work" onerror="this.parentElement.classList.add('empty'); this.remove();">
-            <figcaption class="mono">image &middot; assets/about.jpg</figcaption>
-          </figure>
-          <ul class="skills mono" aria-label="Technologies">
-            <li>C / C++17</li>
-            <li>Python</li>
-            <li>Java</li>
-            <li>TCP/IP</li>
-            <li>Linux / Bash</li>
-            <li>React</li>
-            <li>React Native</li>
-            <li>JavaScript</li>
-            <li>TensorFlow</li>
-            <li>MySQL / SQLite</li>
-            <li>Git / CMake / Docker</li>
-          </ul>
-        </div>
+        <ul class="skills mono" aria-label="Technologies">
+          <li>C / C++17</li>
+          <li>Python</li>
+          <li>Java</li>
+          <li>TCP/IP</li>
+          <li>Linux / Bash</li>
+          <li>React</li>
+          <li>React Native</li>
+          <li>JavaScript</li>
+          <li>TensorFlow</li>
+          <li>MySQL / SQLite</li>
+          <li>Git / CMake / Docker</li>
+        </ul>
       </div>
     </section>
 
@@ -90,16 +77,14 @@
     <section id="experience" class="reveal">
       <h2><span class="prompt">02.</span> experience</h2>
 
-      <figure class="slot wide">
-        <img src="assets/experience.jpg" alt="Work and engineering" onerror="this.parentElement.classList.add('empty'); this.remove();">
-        <figcaption class="mono">image &middot; assets/experience.jpg</figcaption>
-      </figure>
-
       <div class="timeline">
 
         <article class="entry">
           <div class="entry-head">
-            <h3>Real-Time Software Engineer</h3>
+            <h3>
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2"/><path d="M3 13h18"/></svg>
+              Real-Time Software Engineer
+            </h3>
             <span class="date mono">2023 &ndash; Present</span>
           </div>
           <ul class="bullets">
@@ -113,7 +98,10 @@
 
         <article class="entry">
           <div class="entry-head">
-            <h3>Programming Tutor</h3>
+            <h3>
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5h7a3 3 0 0 1 3 3v12a2 2 0 0 0-2-2H2z"/><path d="M22 5h-7a3 3 0 0 0-3 3v12a2 2 0 0 1 2-2h8z"/></svg>
+              Programming Tutor
+            </h3>
             <span class="date mono">2021 &ndash; 2025</span>
           </div>
           <ul class="bullets">
@@ -125,19 +113,17 @@
 
       <h2 class="sub"><span class="prompt">&gt;</span> education</h2>
       <div class="timeline">
-        <article class="entry with-slot">
-          <div>
-            <div class="entry-head">
-              <h3>B.Sc. in Software Engineering <span class="badge mono">Cum Laude &middot; GPA 91</span></h3>
-              <span class="date mono">2025</span>
-            </div>
-            <p class="entry-org mono">Ort Braude College of Engineering</p>
-            <p class="entry-note">Algorithms, Data Structures, OOP, Real-Time Programming, Neural Networks, Machine Learning, AI and Hardware Testing.</p>
+        <article class="entry">
+          <div class="entry-head">
+            <h3>
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 9 12 4 2 9l10 5z"/><path d="M6 11v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5"/><path d="M22 9v6"/></svg>
+              B.Sc. in Software Engineering
+              <span class="badge mono">Cum Laude &middot; GPA 91</span>
+            </h3>
+            <span class="date mono">2025</span>
           </div>
-          <figure class="slot small">
-            <img src="assets/education.jpg" alt="Graduation" onerror="this.parentElement.classList.add('empty'); this.remove();">
-            <figcaption class="mono">image &middot; assets/education.jpg</figcaption>
-          </figure>
+          <p class="entry-org mono">Ort Braude College of Engineering</p>
+          <p class="entry-note">Algorithms, Data Structures, OOP, Real-Time Programming, Neural Networks, Machine Learning, AI and Hardware Testing.</p>
         </article>
       </div>
     </section>
@@ -148,10 +134,7 @@
       <div class="cards">
 
         <article class="card">
-          <figure class="slot thumb">
-            <img src="assets/project-qssl.jpg" alt="QSSL banking interface" onerror="this.parentElement.classList.add('empty'); this.remove();">
-            <figcaption class="mono">image &middot; assets/project-qssl.jpg</figcaption>
-          </figure>
+          <img class="card-art" src="assets/project-qssl.svg" alt="Illustration: a client and a server connected by an encrypted channel with a lock" loading="lazy">
           <div class="card-top">
             <span class="folder mono">QSSL</span>
             <a class="ext" href="https://github.com/matczu-97/QSSL" target="_blank" rel="noopener" aria-label="QSSL on GitHub">GitHub &#8599;</a>
@@ -169,10 +152,7 @@
         </article>
 
         <article class="card">
-          <figure class="slot thumb">
-            <img src="assets/project-job-agent.jpg" alt="Job Agent pipeline" onerror="this.parentElement.classList.add('empty'); this.remove();">
-            <figcaption class="mono">image &middot; assets/project-job-agent.jpg</figcaption>
-          </figure>
+          <img class="card-art" src="assets/project-job-agent.svg" alt="Illustration: job listings flow into an AI agent that produces a tailored resume" loading="lazy">
           <div class="card-top">
             <span class="folder mono">job_agent</span>
             <a class="ext" href="https://github.com/matczu-97/job_agent" target="_blank" rel="noopener" aria-label="job_agent on GitHub">GitHub &#8599;</a>
@@ -190,10 +170,7 @@
         </article>
 
         <article class="card">
-          <figure class="slot thumb">
-            <img src="assets/project-eeg.jpg" alt="EEG classifier plots" onerror="this.parentElement.classList.add('empty'); this.remove();">
-            <figcaption class="mono">image &middot; assets/project-eeg.jpg</figcaption>
-          </figure>
+          <img class="card-art" src="assets/project-eeg.svg" alt="Illustration: EEG brain-wave channels feeding a neural network that outputs ADHD or control" loading="lazy">
           <div class="card-top">
             <span class="folder mono">EGG_CLASSIFIER_CNN</span>
             <a class="ext" href="https://github.com/matczu-97/EGG_CLASSIFIER_CNN" target="_blank" rel="noopener" aria-label="EEG classifier on GitHub">GitHub &#8599;</a>
@@ -211,10 +188,7 @@
         </article>
 
         <article class="card">
-          <figure class="slot thumb">
-            <img src="assets/project-shell.jpg" alt="Linux small shell" onerror="this.parentElement.classList.add('empty'); this.remove();">
-            <figcaption class="mono">image &middot; assets/project-shell.jpg</figcaption>
-          </figure>
+          <img class="card-art" src="assets/project-shell.svg" alt="Illustration: a terminal window running shell commands with pipes and signals" loading="lazy">
           <div class="card-top">
             <span class="folder mono">Linux_small_shell</span>
             <a class="ext" href="https://github.com/matczu-97/Linux_small_shell" target="_blank" rel="noopener" aria-label="Linux small shell on GitHub">GitHub &#8599;</a>
@@ -230,10 +204,7 @@
         </article>
 
         <article class="card">
-          <figure class="slot thumb">
-            <img src="assets/project-cems.jpg" alt="CEMS exam software" onerror="this.parentElement.classList.add('empty'); this.remove();">
-            <figcaption class="mono">image &middot; assets/project-cems.jpg</figcaption>
-          </figure>
+          <img class="card-art" src="assets/project-cems.svg" alt="Illustration: an exam sheet feeding a MySQL database that produces a results report" loading="lazy">
           <div class="card-top">
             <span class="folder mono">Cems</span>
             <a class="ext" href="https://github.com/matczu-97/Cems" target="_blank" rel="noopener" aria-label="Cems on GitHub">GitHub &#8599;</a>
@@ -260,15 +231,19 @@
       <div class="cards personal-cards">
 
         <article class="card">
-          <figure class="slot thumb">
-            <img src="assets/fencing.jpg" alt="Matan fencing" onerror="this.parentElement.classList.add('empty'); this.remove();">
-            <figcaption class="mono">image &middot; assets/fencing.jpg</figcaption>
-          </figure>
-          <h3>Fencing</h3>
+          <h3>
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 3 8 16"/><path d="m7 11 6 6"/><path d="m8 16-4 4"/></svg>
+            Fencing
+          </h3>
           <p>
             I've been a foil fencer my whole life, and I still am. I was Israel champion many years in a row,
             most recently in 2021, and ranked number 1 in the country. I've competed at every level of the
             sport, including the world championship and Olympic qualification tournaments.
+          </p>
+          <p>
+            Fencing runs in the family: my mother,
+            <a href="https://en.wikipedia.org/wiki/Lydia_Hatuel-Czuckermann" target="_blank" rel="noopener">Lydia Hatuel-Czuckermann</a>,
+            is an Israeli foil fencer who competed at the 1984, 1992 and 1996 Olympic Games.
           </p>
           <ul class="tags mono">
             <li>Foil</li><li>Israel champion</li><li>Ranked #1</li><li>World championship</li><li>Olympic qualification</li>
@@ -276,11 +251,10 @@
         </article>
 
         <article class="card">
-          <figure class="slot thumb">
-            <img src="assets/diving.jpg" alt="Matan diving" onerror="this.parentElement.classList.add('empty'); this.remove();">
-            <figcaption class="mono">image &middot; assets/diving.jpg</figcaption>
-          </figure>
-          <h3>Diving</h3>
+          <h3>
+            <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6c.6.5 1.2 1 2.5 1C7 7 7 5 9.5 5c2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/><path d="M2 12c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/><path d="M2 18c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/></svg>
+            Diving
+          </h3>
           <p>
             I'm an SSI Master Scuba Diver, a rank earned by completing many courses along the way, including
             Rescue Diver.

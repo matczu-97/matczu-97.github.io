@@ -11,20 +11,11 @@ script.js      typing effect + scroll reveal
 assets/        your images (see below)
 ```
 
-## Add your images
+## Images
 
-Create an `assets/` folder and save pictures with these exact names. Any that are missing show a dashed placeholder showing the expected file name.
-
-| File | Where it appears |
-| --- | --- |
-| `photo.jpg` | hero portrait (square, ~600x600 px). Falls back to an "MC" badge |
-| `about.jpg` | About section |
-| `experience.jpg` | wide banner above Experience (about 21:8) |
-| `education.jpg` | Education entry |
-| `project-qssl.jpg`, `project-job-agent.jpg`, `project-eeg.jpg`, `project-shell.jpg`, `project-cems.jpg` | project cards (16:9) |
-| `fencing.jpg`, `diving.jpg` | Personal section cards (16:9) |
-
-Pictures are cropped to fit, so landscape images around 1200 px wide work best. To hide every slot that has no picture yet, change `<body>` to `<body class="hide-empty">` in `index.html`.
+- `assets/photo.jpg` is the hero portrait (square, about 800x800 px). If it is missing, a simple person icon is shown instead.
+- `assets/project-*.svg` are original illustrations for the project cards (drawn for this site, so no licensing concerns). To use a real screenshot instead, save it in `assets/` and change the `src` of that card's `<img class="card-art">` in `index.html` (16:9 images fit best).
+- The small icons in Experience, Education and Personal are inline SVGs in `index.html`.
 
 ## Run locally
 
