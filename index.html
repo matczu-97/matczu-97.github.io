@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Matan Czuckermann | Real-Time Software Engineer</title>
+  <meta name="description" content="Portfolio of Matan Czuckermann, a real-time C++ software engineer with 4 years of experience, multiple-time Israel foil fencing champion and SSI Master Scuba Diver.">
+  <meta name="theme-color" content="#0a0e14">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<!-- Tip: to hide every image slot that has no picture yet, change <body> to <body class="hide-empty"> -->
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <header class="nav">
+    <a class="logo" href="#top" aria-label="Home"><span class="prompt">&gt;</span> mc<span class="cursor">_</span></a>
+    <nav aria-label="Primary">
+      <a href="#about">about</a>
+      <a href="#experience">experience</a>
+      <a href="#projects">projects</a>
+      <a href="#personal">personal</a>
+      <a href="#contact">contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-text">
+        <p class="mono muted"><span class="prompt">~/matan $</span> whoami</p>
+        <h1>Matan Czuckermann</h1>
+        <p class="role mono"><span id="typed">Real-Time Software Engineer</span><span class="cursor">|</span></p>
+        <p class="lead">I write real-time C++ by day and build web and mobile apps with React and React Native by night.</p>
+        <div class="cta">
+          <a class="btn primary" href="#projects">View projects</a>
+          <a class="btn" href="#contact">Get in touch</a>
+        </div>
+      </div>
+      <div class="avatar" aria-hidden="false">
+        <img src="assets/photo.jpg" alt="Portrait of Matan Czuckermann"
+             onerror="this.parentElement.classList.add('no-photo'); this.remove();">
+        <span class="initials" aria-hidden="true">MC</span>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="reveal">
+      <h2><span class="prompt">01.</span> about</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            I'm a software engineer (B.Sc., cum laude) with 4 years of professional experience in production C++
+            and Python, specializing in high-performance, real-time systems on Linux with deep knowledge of the
+            TCP/IP network stack. I'm experienced in low-level networking, performance optimization and
+            hardware-software co-development, and familiar with ML frameworks, LLM tooling and parallel
+            programming.
+          </p>
+          <p>
+            Outside of work I build web and mobile products with React and React Native, and I enjoy projects
+            that sit at the edge of what I already know, from post-quantum cryptography to machine learning on
+            EEG data and AI-driven automation.
+          </p>
+        </div>
+        <div class="about-side">
+          <figure class="slot">
+            <img src="assets/about.jpg" alt="Matan at work" onerror="this.parentElement.classList.add('empty'); this.remove();">
+            <figcaption class="mono">image &middot; assets/about.jpg</figcaption>
+          </figure>
+          <ul class="skills mono" aria-label="Technologies">
+            <li>C / C++17</li>
+            <li>Python</li>
+            <li>Java</li>
+            <li>TCP/IP</li>
+            <li>Linux / Bash</li>
+            <li>React</li>
+            <li>React Native</li>
+            <li>JavaScript</li>
+            <li>TensorFlow</li>
+            <li>MySQL / SQLite</li>
+            <li>Git / CMake / Docker</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE + EDUCATION -->
+    <section id="experience" class="reveal">
+      <h2><span class="prompt">02.</span> experience</h2>
+
+      <figure class="slot wide">
+        <img src="assets/experience.jpg" alt="Work and engineering" onerror="this.parentElement.classList.add('empty'); this.remove();">
+        <figcaption class="mono">image &middot; assets/experience.jpg</figcaption>
+      </figure>
+
+      <div class="timeline">
+
+        <article class="entry">
+          <div class="entry-head">
+            <h3>Real-Time Software Engineer</h3>
+            <span class="date mono">2023 &ndash; Present</span>
+          </div>
+          <ul class="bullets">
+            <li>Develop high-performance C++17 software for a real-time, multi-process Linux system with strict low-latency requirements, including networking over TCP/UDP, GigE Vision (Ethernet), I2C and UART.</li>
+            <li>Work hands-on with TCP/IP stack internals: Ethernet interrupt handling, socket-level programming, multi-threaded packet processing, and synchronization primitives such as semaphores and shared memory.</li>
+            <li>Profile and optimize performance: bottleneck identification, memory throughput tuning and latency reduction across user space and kernel space.</li>
+            <li>Build production C++ libraries using RAII, smart pointers, templates, move semantics and the STL, modernizing and scaling a large performance-critical codebase.</li>
+            <li>Design and implement cryptographic communication protocols (KYBER, Dilithium, RSA, ECC, AES), collaborating with HW, FW and SW teams globally.</li>
+          </ul>
+        </article>
+
+        <article class="entry">
+          <div class="entry-head">
+            <h3>Programming Tutor</h3>
+            <span class="date mono">2021 &ndash; 2025</span>
+          </div>
+          <ul class="bullets">
+            <li>Tutored undergraduate students in C, C++, Python, algorithms and data structures.</li>
+          </ul>
+        </article>
+
+      </div>
+
+      <h2 class="sub"><span class="prompt">&gt;</span> education</h2>
+      <div class="timeline">
+        <article class="entry with-slot">
+          <div>
+            <div class="entry-head">
+              <h3>B.Sc. in Software Engineering <span class="badge mono">Cum Laude &middot; GPA 91</span></h3>
+              <span class="date mono">2025</span>
+            </div>
+            <p class="entry-org mono">Ort Braude College of Engineering</p>
+            <p class="entry-note">Algorithms, Data Structures, OOP, Real-Time Programming, Neural Networks, Machine Learning, AI and Hardware Testing.</p>
+          </div>
+          <figure class="slot small">
+            <img src="assets/education.jpg" alt="Graduation" onerror="this.parentElement.classList.add('empty'); this.remove();">
+            <figcaption class="mono">image &middot; assets/education.jpg</figcaption>
+          </figure>
+        </article>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="reveal">
+      <h2><span class="prompt">03.</span> projects</h2>
+      <div class="cards">
+
+        <article class="card">
+          <figure class="slot thumb">
+            <img src="assets/project-qssl.jpg" alt="QSSL banking interface" onerror="this.parentElement.classList.add('empty'); this.remove();">
+            <figcaption class="mono">image &middot; assets/project-qssl.jpg</figcaption>
+          </figure>
+          <div class="card-top">
+            <span class="folder mono">QSSL</span>
+            <a class="ext" href="https://github.com/matczu-97/QSSL" target="_blank" rel="noopener" aria-label="QSSL on GitHub">GitHub &#8599;</a>
+          </div>
+          <h3>Quantum-Resistant Banking Communication</h3>
+          <p>
+            A proof-of-concept banking system that protects client-server traffic with hybrid classical and
+            post-quantum cryptography. Keys are exchanged with RSA plus Kyber, messages are signed with both
+            ECC and Dilithium, and the AES session key is derived by XOR-ing the RSA and Kyber outputs.
+            Includes a WPF banking interface. Built together with Raz Tibi.
+          </p>
+          <ul class="tags mono">
+            <li>C</li><li>OpenSSL</li><li>Kyber</li><li>Dilithium</li><li>WPF</li><li>CMake</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <figure class="slot thumb">
+            <img src="assets/project-job-agent.jpg" alt="Job Agent pipeline" onerror="this.parentElement.classList.add('empty'); this.remove();">
+            <figcaption class="mono">image &middot; assets/project-job-agent.jpg</figcaption>
+          </figure>
+          <div class="card-top">
+            <span class="folder mono">job_agent</span>
+            <a class="ext" href="https://github.com/matczu-97/job_agent" target="_blank" rel="noopener" aria-label="job_agent on GitHub">GitHub &#8599;</a>
+          </div>
+          <h3>Job Agent System</h3>
+          <p>
+            An AI-powered job search pipeline. It scrapes LinkedIn, Indeed and Glassdoor, scores each listing
+            0&ndash;100 against your resume with Claude, then rewrites a one-page tailored <code>.docx</code>
+            resume for the best matches, with optional cover letters. Everything is tracked in SQLite, and a
+            daily scheduler or single-URL mode keeps it hands-off.
+          </p>
+          <ul class="tags mono">
+            <li>Python</li><li>Claude API</li><li>JobSpy</li><li>SQLite</li><li>python-docx</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <figure class="slot thumb">
+            <img src="assets/project-eeg.jpg" alt="EEG classifier plots" onerror="this.parentElement.classList.add('empty'); this.remove();">
+            <figcaption class="mono">image &middot; assets/project-eeg.jpg</figcaption>
+          </figure>
+          <div class="card-top">
+            <span class="folder mono">EGG_CLASSIFIER_CNN</span>
+            <a class="ext" href="https://github.com/matczu-97/EGG_CLASSIFIER_CNN" target="_blank" rel="noopener" aria-label="EEG classifier on GitHub">GitHub &#8599;</a>
+          </div>
+          <h3>EEG Classifier for ADHD Diagnosis</h3>
+          <p>
+            A convolutional neural network that classifies EEG recordings of 61 children with ADHD and 60
+            healthy controls (ages 7&ndash;12). Signals come from 19 channels sampled at 128&nbsp;Hz while the
+            children performed a visual attention task. The repo also holds a written analysis of the data and
+            saved result plots.
+          </p>
+          <ul class="tags mono">
+            <li>Python</li><li>TensorFlow / Keras</li><li>scikit-learn</li><li>pandas</li><li>seaborn</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <figure class="slot thumb">
+            <img src="assets/project-shell.jpg" alt="Linux small shell" onerror="this.parentElement.classList.add('empty'); this.remove();">
+            <figcaption class="mono">image &middot; assets/project-shell.jpg</figcaption>
+          </figure>
+          <div class="card-top">
+            <span class="folder mono">Linux_small_shell</span>
+            <a class="ext" href="https://github.com/matczu-97/Linux_small_shell" target="_blank" rel="noopener" aria-label="Linux small shell on GitHub">GitHub &#8599;</a>
+          </div>
+          <h3>Linux Small Shell</h3>
+          <p>
+            A custom Linux shell written from scratch in C, covering process management, signal handling,
+            piping and other OS internals. Launch <code>src/advanced.sh</code> on Linux or Ubuntu to start it.
+          </p>
+          <ul class="tags mono">
+            <li>C</li><li>Linux</li><li>Processes</li><li>Signals</li><li>Pipes</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <figure class="slot thumb">
+            <img src="assets/project-cems.jpg" alt="CEMS exam software" onerror="this.parentElement.classList.add('empty'); this.remove();">
+            <figcaption class="mono">image &middot; assets/project-cems.jpg</figcaption>
+          </figure>
+          <div class="card-top">
+            <span class="folder mono">Cems</span>
+            <a class="ext" href="https://github.com/matczu-97/Cems" target="_blank" rel="noopener" aria-label="Cems on GitHub">GitHub &#8599;</a>
+          </div>
+          <h3>CEMS: Educational Exam System</h3>
+          <p>
+            A Java application for creating exams for students and going over the resulting reports, built as
+            a group project. Data lives in a MySQL database and is read and written with SQL queries.
+          </p>
+          <ul class="tags mono">
+            <li>Java</li><li>MySQL</li><li>SQL</li><li>Group project</li>
+          </ul>
+        </article>
+
+      </div>
+      <p class="more mono muted">more on <a href="https://github.com/matczu-97?tab=repositories" target="_blank" rel="noopener">github.com/matczu-97</a></p>
+    </section>
+
+    <!-- PERSONAL -->
+    <section id="personal" class="reveal">
+      <h2><span class="prompt">04.</span> personal</h2>
+      <p class="personal-lead">Away from the keyboard, I'm a competitive foil fencer and an SSI Master Scuba Diver. Both are about preparation, focus and staying calm when it counts.</p>
+
+      <div class="cards personal-cards">
+
+        <article class="card">
+          <figure class="slot thumb">
+            <img src="assets/fencing.jpg" alt="Matan fencing" onerror="this.parentElement.classList.add('empty'); this.remove();">
+            <figcaption class="mono">image &middot; assets/fencing.jpg</figcaption>
+          </figure>
+          <h3>Fencing</h3>
+          <p>
+            I've been a foil fencer my whole life, and I still am. I was Israel champion many years in a row,
+            most recently in 2021, and ranked number 1 in the country. I've competed at every level of the
+            sport, including the world championship and Olympic qualification tournaments.
+          </p>
+          <ul class="tags mono">
+            <li>Foil</li><li>Israel champion</li><li>Ranked #1</li><li>World championship</li><li>Olympic qualification</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <figure class="slot thumb">
+            <img src="assets/diving.jpg" alt="Matan diving" onerror="this.parentElement.classList.add('empty'); this.remove();">
+            <figcaption class="mono">image &middot; assets/diving.jpg</figcaption>
+          </figure>
+          <h3>Diving</h3>
+          <p>
+            I'm an SSI Master Scuba Diver, a rank earned by completing many courses along the way, including
+            Rescue Diver.
+          </p>
+          <ul class="tags mono">
+            <li>SSI Master Scuba Diver</li><li>Rescue Diver</li>
+          </ul>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="reveal">
+      <h2><span class="prompt">05.</span> contact</h2>
+      <p class="contact-lead">Interested in working together, or just want to talk about a project? The best way to reach me is on LinkedIn.</p>
+      <a class="btn primary" href="https://www.linkedin.com/in/matan-czuckermann/" target="_blank" rel="noopener">Connect on LinkedIn &#8599;</a>
+    </section>
+  </main>
+
+  <footer>
+    <p class="mono muted">&copy; <span id="year">2026</span> Matan Czuckermann</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
